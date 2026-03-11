@@ -1,0 +1,55 @@
+{
+  "manifest_version": 2,
+  "name": "GitHub Dark Default",
+  "version": "1.0.1",
+  "description": "Firefox theme inspired by the GitHub Dark Default Visual Studio Code theme, using Primer’s dark color palette.",
+  "author": "Sun Knudsen",
+  "homepage_url": "https://github.com/sunknudsen/github-dark-default-firefox-theme",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "github-dark-default@firefox-theme"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame":                          "#0f1115",
+      "frame_inactive":                 "#010409",
+      "tab_background_text":            "#868686",
+      "tab_background_separator":       "#252729",
+      "tab_selected":                   "#0f1115",
+      "tab_line":                       "#ef866e",
+      "tab_loading_fill":               "#3a83ec",
+      "toolbar":                        "#0f1115",
+      "toolbar_text":                   "#e8edf1",
+      "toolbar_top_separator":          "#353638",
+      "toolbar_bottom_separator":       "#353638",
+      "toolbar_vertical_separator":     "#353638",
+      "toolbar_field":                  "#0f1115",
+      "toolbar_field_text":             "#e8edf1",
+      "toolbar_field_border":           "#353638",
+      "toolbar_field_focus":            "#0f1115",
+      "toolbar_field_text_focus":       "#e8edf1",
+      "toolbar_field_border_focus":     "#2b72df",
+      "toolbar_field_highlight":        "#164394",
+      "toolbar_field_highlight_text":   "#e8edf1",
+      "icons":                          "#949494",
+      "icons_attention":                "#ef866e",
+      "button_background_hover":        "#252729",
+      "button_background_active":       "#353638",
+      "popup":                          "#191b1f",
+      "popup_text":                     "#e8edf1",
+      "popup_border":                   "#353638",
+      "popup_highlight":                "#122f65",
+      "popup_highlight_text":           "#e8edf1",
+      "bookmark_text":                  "#e8edf1",
+      "ntp_background":                 "#0f1115",
+      "ntp_card_background":            "#191b1f",
+      "ntp_text":                       "#e8edf1",
+      "sidebar":                        "#010409",
+      "sidebar_text":                   "#e8edf1",
+      "sidebar_border":                 "#353638",
+      "sidebar_highlight":              "#122f65",
+      "sidebar_highlight_text":         "#e8edf1"
+    }
+  }
+}
